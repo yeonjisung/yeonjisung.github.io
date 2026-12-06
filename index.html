@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko" data-tone="1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="서양화가 연지성. 시간과 기억을 색으로, 자연과 역사를 작품으로 만납니다.">
+  <title>연지성 — 시간과 기억을 색으로</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.13.0/index.js","gsap/Observer":"https://cdn.jsdelivr.net/npm/gsap@3.13.0/Observer.js","gsap/Flip":"https://cdn.jsdelivr.net/npm/gsap@3.13.0/Flip.js"}}</script>
+</head>
+<body class="at-door">
+  <a class="skip" href="#artist">작가 소개로 이동</a>
+  <header class="topbar"><a class="signature" href="#" aria-label="연지성 전시 처음으로">연지성</a><nav><a href="#artist">작가 소개</a><a href="#contact">연락</a></nav></header>
+  <main>
+    <section class="exhibition" aria-label="대표 작품 전시">
+      <div id="stage" class="stage" aria-label="작품을 좌우로 밀어 감상하세요">
+        <div class="flat-gallery"><img id="flat-image" src="./img/work1.jpg" alt="소나무 — 노란 바탕 위 색색의 한지 조각" fetchpriority="high"></div>
+        <div class="wall-fade" aria-hidden="true"></div>
+      </div>
+      <article class="caption" aria-live="polite" aria-atomic="true">
+        <span class="eyebrow">연지성 · 대표 작품</span>
+        <h1 class="work-title">소나무</h1><p id="work-meta" class="work-meta">162.2 × 130.3 cm · mixed media on Canvas</p>
+        <p id="work-description">배경이 되는 땅이 단단해야 나무도 잘 자라듯 기본 작업부터 신중하게 작업을 한다. 소나무 껍질을 한지에 표현하는데 거기에 담긴 채색은 빛을 재해석한 것으로 빛은 바로 흘러간 시간이다.</p>
+      </article>
+      <div class="gallery-bottom">
+        <div class="navigation"><span id="counter" aria-label="현재 작품 1, 전체 4">1 <span class="counter-dash">—</span> 4</span><div class="arrows"><button id="previous" aria-label="이전 작품">←</button><button id="next" aria-label="다음 작품">→</button></div><button id="play-toggle" aria-pressed="false">잠시 멈춤</button></div>
+        <div class="strip-wrap"><span class="strip-label">작품 자세히 보기</span><div id="strip" class="strip" aria-label="작품 확대 보기"></div></div>
+        <a href="#artist" class="about-link">작가 소개 ↓</a>
+      </div>
+    </section>
+    <section id="artist" class="artist section-pad">
+      <div class="section-heading"><span>작가 소개</span><span>연지성 · 서양화가</span></div>
+      <blockquote class="type-quote">“나의 작업은<br>자연과 역사의 결합이다.”</blockquote>
+      <div class="artist-rule rise-in" aria-hidden="true"></div>
+      <div class="artist-body rise-in">
+        <p>나는 소나무 껍질과 소나무가 자라는 형태를 주의 깊게 관찰하고 있다. 경사가 급한 곳이나 바위틈 사이에도 뿌리를 내리고, 기울어진 자리에서도 꼿꼿하게 자라기 때문이다.</p>
+        <p>소나무 껍질을 한지에 표현하는데, 거기에 담긴 채색은 빛을 재해석한 것으로 빛은 바로 흘러간 시간이다.</p>
+        <details class="artist-note">
+          <summary>작가노트 전체 보기</summary>
+          <p>오래전 상해임시정부를 갔을 때, 입구에 걸려 있는 순국선열의 사진을 보고 오열을 하였다. 애국심에 관하여 생각조차 해 본 적 없던 나에게 커다란 돌이 내려와 큰 파장을 준 것이다. 한국에 와서 우리나라의 역사를 세계에 알리기 위해 가장 좋은 소재를 찾아다니고 연구하며 3년의 세월이 걸려 탄생한 것이 소나무이다. 잊혀 가는 우리의 역사를 다시 한번 더 생각하자는 나의 깊은 바람을 바탕으로 두고 있다.</p><p>소나무는 품종에 따라 모양도 자라는 형태도 다르지만, 경사가 급한 곳이나 바위틈 사이에도 뿌리를 내리고 기울어진 자리에서도 꼿꼿하게 자란다. 우리의 얼굴에 생기는 주름처럼, 껍질 하나하나에 수많은 희로애락이 담겨 있다. 여리고 여린 껍질이 점점 단단하고 두꺼워져 어떤 비바람 속에서도 그 자리를 지킨다. 이것이 나라를 지키던 조상들의 강인함과 같다.</p><p>소나무 껍질을 한지에 표현하는데, 거기에 담긴 채색은 빛을 재해석한 것으로 빛은 바로 흘러간 시간이다. 한지에는 나무의 숨결이 그대로 담겨 있기에 그 질감을 더 살려야 할 필요가 있음을 발견했다. 내게 영감을 주었던 것은 바로 ‘자연의 숨’으로, 이것이 내 예술의 중심이다.</p><p>나는 가식적인 표현은 하지 않고 내가 바로 소나무가 되고, 바람이 되어 흘러가는 대로 할 따름이다. 삼면이 바다인 작은 이 나라에 무수히 많은 침략을 버티고 이겨낸 우리의 조상이 있었기에 대한민국이 있다. 그 감사함을 잊지 않고자 오늘도 열심히 소나무를 그린다.</p>
+        </details>
+        <p class="affiliation">한국미술협회 회원 · ADAGP · 라보체갤러리 소속 작가</p>
+      </div>
+    </section>
+    <section id="history" class="history section-pad"><div class="section-heading"><h2>이력</h2><span>수상과 전시</span></div><div id="history-lists"></div></section>
+    <section id="contact" class="contact" aria-label="연락"><div class="contact-box"><span class="contact-label">작품 문의</span><div class="contact-items"><a href="https://www.instagram.com/jisung.love" target="_blank" rel="noopener noreferrer" aria-label="인스타그램 jisung.love"><svg class="contact-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" class="dot"/></svg><span>jisung.love</span></a><a href="mailto:parkminrosa21@gmail.com" aria-label="이메일 parkminrosa21@gmail.com"><svg class="contact-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg><span>parkminrosa21@gmail.com</span></a></div></div></section>
+  </main>
+  <section id="entrance" class="entrance intro-slit" aria-label="전시관 입구">
+    <div class="intro-fallback" aria-hidden="true"></div>
+    <div class="entry-light" aria-hidden="true"></div><div class="entry-floor" aria-hidden="true"></div>
+    <div class="portal" aria-hidden="true"><div class="door-leaf left"><i></i></div><div class="door-leaf right"><i></i></div></div>
+    <div class="entry-copy"><span class="entry-subtitle">나의 작업은 <span class="quote-tail">자연과 역사의 결합이다</span></span></div>
+    <button id="enter" aria-label="전시관 들어가기">
+      <span class="intro-tap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10"/><path d="M12 10V9a1.5 1.5 0 0 1 3 0v1.5"/><path d="M15 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.6-2.2L4 15.5a1.5 1.5 0 0 1 2.3-1.9L9 16V11"/></svg></span>
+      <span id="entry-prompt" class="entry-prompt" role="status">불러오는 중</span>
+    </button>
+    <noscript><p class="noscript">작품을 보려면 자바스크립트를 켜 주세요.</p></noscript>
+  </section>
+  <aside class="choices"><details id="choice-panel"><summary>목업 선택</summary><div class="choice-content"><fieldset><legend>시안</legend><div class="choice-row" data-theme-choices></div></fieldset><fieldset><legend>넘김</legend><div class="choice-row"><button data-stay="3">3초</button><button data-stay="5">천천히</button></div></fieldset><fieldset><legend>입장</legend><div class="choice-row"><button data-entry="tap">누르면 들어감</button><button data-entry="scroll">스크롤하면 들어감</button></div></fieldset></div></details></aside>
+  <dialog id="detail" aria-label="작품 자세히 보기"><div class="detail-top"><span>연지성 · 작품 자세히 보기</span><button id="close-detail">닫기</button></div><div class="detail-grid"><div class="detail-art"><img id="detail-image" src="./img/work1.jpg" alt="소나무 — 노란 바탕 위 색색의 한지 조각" data-flip-id="selected-art"></div><article class="detail-caption"><h2 class="work-title">소나무</h2><p id="detail-meta" class="work-meta">162.2 × 130.3 cm · mixed media on Canvas</p><p id="detail-description"></p><span class="note-label">작가노트</span><p class="zoom-hint">두 손가락으로 확대해 한지의 결을 살펴보세요.</p></article></div></dialog>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
